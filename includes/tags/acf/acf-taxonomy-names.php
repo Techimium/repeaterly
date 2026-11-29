@@ -48,12 +48,7 @@ class ACF_Taxonomy_Names extends Tag {
 			]
 		);
 
-		$this->add_control(
-			'fallback',
-			[
-				'label' => esc_html__( 'Fallback', 'repeaterly' ),
-			]
-		);
+		// Elementor\Core\DynamicTags\Tag adds the fallback control in its Advanced section.
 	}
 
 	public function render() {

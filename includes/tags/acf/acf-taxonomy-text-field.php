@@ -36,12 +36,7 @@ class ACF_Taxonomy_Text_Field extends Tag {
 	protected function register_controls() {
 		$this->register_acf_taxonomy_controls(true);
 
-		$this->add_control(
-			'fallback',
-			[
-				'label' => esc_html__( 'Fallback', 'repeaterly' ),
-			]
-		);
+		// Elementor\Core\DynamicTags\Tag adds the fallback control in its Advanced section.
 	}
 
 	public function render() {
