@@ -3,7 +3,7 @@ Contributors: techimium, mdashraful
 Tags: acf repeater, elementor, dynamic tags, acf flexible content, custom fields
 Requires at least: 5.9
 Tested up to: 7.1
-Stable tag: 2.3.0
+Stable tag: 2.4.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -40,6 +40,7 @@ Works with:
 
 - Any ACF field or subfield, including fields inside Repeater and Relationship fields
 - ACF Options Page fields — pull site-wide (global) content into any widget
+- ACF Taxonomy fields, including the custom fields saved on a term
 - Post title, content, excerpt, URL, featured image, and more
 
 No other free plugin supports ACF subfields in dynamic tags. That's what makes this special.
@@ -258,6 +259,10 @@ Browse the [documentation](https://repeaterly.com/documentation) for setup guide
 15. Elementor Atomic Widgets and per-item dynamic styles (Pro) — give every repeated item its own ACF-driven colors, backgrounds, borders, and responsive styling
 
 == Changelog ==
+
+= 2.4.0 =
+Added: ACF Taxonomy dynamic tags: Name, Names (lists every selected term), Description and URL, plus Text Field, Image Field and URL Field for custom fields saved on the first selected term.
+Works with every Repeaterly Pro version; no settings change and no re-save is needed.
 
 = 2.3.0 =
 Improved: ACF fields render correctly in every Return Format.
