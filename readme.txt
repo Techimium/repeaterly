@@ -40,6 +40,7 @@ Works with:
 
 - Any ACF field or subfield, including fields inside Repeater and Relationship fields
 - ACF Options Page fields — pull site-wide (global) content into any widget
+- ACF Taxonomy fields, including the custom fields saved on a term
 - Post title, content, excerpt, URL, featured image, and more
 
 No other free plugin supports ACF subfields in dynamic tags. That's what makes this special.
@@ -260,7 +261,8 @@ Browse the [documentation](https://repeaterly.com/documentation) for setup guide
 == Changelog ==
 
 = 2.4.0 =
-Added: ACF Taxonomy Name, Names, Description, URL, Text Field, Image Field and URL Field tags read the terms of an ACF Taxonomy field, including the custom fields of the first term.
+Added: ACF Taxonomy dynamic tags: Name, Names (lists every selected term), Description and URL, plus Text Field, Image Field and URL Field for custom fields saved on the first selected term.
+Works with every Repeaterly Pro version; no settings change and no re-save is needed.
 
 = 2.3.0 =
 Improved: ACF fields render correctly in every Return Format.
