@@ -20,6 +20,8 @@ class RepeaterlyAccordionHandler extends elementorModules.frontend.handlers.Base
             } else {
                 this.$element.find('.elementor-accordion-item').removeClass('elementor-active');
                 this.$element.find('.elementor-tab-content').slideUp();
+                this.$element.find('.elementor-accordion-icon-closed').show();
+                this.$element.find('.elementor-accordion-icon-opened').hide();
 
                 $item.addClass('elementor-active');
                 $item.find('.elementor-accordion-icon-closed').hide()
